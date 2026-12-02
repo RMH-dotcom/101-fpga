@@ -42,6 +42,11 @@ obj_dir/
 formal/*/
 !formal/*.sby
 
+# hdlbits projects
+hdlbits/*
+!hdlbits/*.v
+!hdlbits/*.sv
+
 # Other
 .directory
 .projectile
